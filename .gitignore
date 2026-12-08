@@ -1,0 +1,10 @@
+bin/
+*.class
+*.log
+target/
+.settings/
+.idea/
+*.iml
+node_modules/
+.env
+.DS_Store
